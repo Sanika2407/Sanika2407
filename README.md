@@ -38,6 +38,8 @@ PCET's Pimpri Chinchwad Polytechnic
 - CSS
 - JavaScript
 - PHP
+- React
+- Neo4j
 
 ---
 
@@ -65,16 +67,22 @@ PCET's Pimpri Chinchwad Polytechnic
 
 ## 📖 Currently Studying
 
-- Database Management Systems (DBMS)
-- Discrete Mathematics
-- Internet of Things (IoT)
-- Web Development
-- Computer Organization & Microprocessor
-- Engineering Product Design
+- Artificial Intelligence (AI)
+- Theory of Computation
+- Robotics And Automation
+- Computer Network
 
 ---
 
 ## 🚀 Projects
+
+### RepoAtlas – AI Repository Intelligence Platform
+- **Technologies:** React, FastAPI, Python, Neo4j, Ollama, GitHub OAuth
+- Built AI system to analyze GitHub repos and generate dependency graphs
+- Developed natural language query system for codebase understanding
+- Created secret scanner detecting 30+ API key patterns
+- Integrated local LLM (Ollama) for summaries and code review and GitHub OAuth and encrypted ZIP export system 
+
 
 ### 🛒 E-Commerce Website (Dummy Project)
 A basic web-based **e-commerce platform prototype** developed for learning web development concepts.
